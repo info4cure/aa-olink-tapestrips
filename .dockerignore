@@ -1,0 +1,13 @@
+*
+!Dockerfile
+!requirements.txt
+!SHA256SUMS
+!README.md
+!CITATION.cff
+!.zenodo.json
+!inputs
+!inputs/*.tsv
+!reference
+!reference/*.tsv
+!tools
+!tools/*.py

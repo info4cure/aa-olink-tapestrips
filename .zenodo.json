@@ -1,0 +1,51 @@
+{
+  "title": "Scalp tape-strip proteomics in alopecia areata: figure reproducibility package",
+  "upload_type": "software",
+  "version": "0.1.0",
+  "description": "Scripts, Docker build recipe and frozen assay-level input tables to reconstruct the baseline protein detectability figure and the integrated ternary figure for scalp tape-strip proteomics in alopecia areata. The workflow verifies the ternary inputs and summaries across 92 assays and 28 model–contrast scenarios. Participant-level data and cell-level inputs are excluded.",
+  "creators": [
+    {
+      "name": "Mochón-Jiménez, Carmen",
+      "orcid": "0009-0002-4124-0820"
+    },
+    {
+      "name": "Gay-Mimbrera, Jesús",
+      "orcid": "0000-0001-7223-1922"
+    },
+    {
+      "name": "Dávila-Flores, Viviana",
+      "orcid": "0009-0008-5025-3387"
+    },
+    {
+      "name": "Rivera-Ruiz, Irene",
+      "orcid": "0009-0005-2304-0114"
+    },
+    {
+      "name": "Sanz-Cabanillas, Juan Luis",
+      "orcid": "0000-0002-8990-1459"
+    },
+    {
+      "name": "Gómez-García, Francisco",
+      "orcid": "0000-0003-0508-6918"
+    },
+    {
+      "name": "López-Viñau, Teresa",
+      "orcid": "0000-0003-3493-6969"
+    },
+    {
+      "name": "Isla-Tejera, Beatriz",
+      "orcid": "0000-0001-5233-7949"
+    },
+    {
+      "name": "Ruano, Juan",
+      "orcid": "0000-0002-0286-4107"
+    }
+  ],
+  "keywords": [
+    "alopecia areata",
+    "tape stripping",
+    "Olink",
+    "proteomics",
+    "reproducibility"
+  ]
+}
